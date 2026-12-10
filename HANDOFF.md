@@ -12,6 +12,34 @@ page versions are **behind** live.
 
 ---
 
+## 2026-12-10 — Deployed dark mode matched to My Dashboard (Claude Code, PC)
+
+### Live
+- Worker Version ID: `13e49d5e-1835-4142-a4f7-cb88628e2fe0`
+- Marketing **`0.12.119`**, Planner **`2.10.20`**, Kanban **`1.10.21`**
+- Deployed from `claude/dreamy-hopper-3ydimr` (Proton Drive clone)
+
+### Why
+Jarvis: Homebase dark mode should use the same dark theme as their personal
+dashboard (`My Dashboard`, matched to the Obsidian vault theme).
+
+### What
+Every `body.dark` rule (index, planner, kanban, marketing, `js/ppc-homebase.js`,
+`js/ppc-select.js`) remapped from the old navy palette to the dashboard's:
+bg `#100E17`, surface `#191621`, nav/inset `#0D0B12`, text `#F7F5F2`,
+text-2 `#A19DB0`, borders `rgba(71,133,137,0.28/0.16)`, teal accent `#5BA3A8`.
+Derived extras: hover `#221E2C`, soft text `#CCC9D1`, faint `#5D5968`,
+strong border `rgba(71,133,137,0.45)`. Light mode untouched.
+
+### Safe for cards?
+Yes — CSS only.
+
+### Open / next
+Marketing has no dark styling for its section bars and filter pills (they
+stay light in dark mode). Wrangler OAuth on the PC had expired; re-logged in.
+
+---
+
 ## 2026-11-09 — Deployed Unscheduled lanes: one card per row 0.12.118 (Claude Code, PC)
 
 ### Live

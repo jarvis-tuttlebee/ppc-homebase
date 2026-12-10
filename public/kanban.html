@@ -521,11 +521,11 @@
     .ctx-item:hover { background: rgba(44,44,44,0.06); }
     .ctx-item.danger { color: #8A5A3B; }
     .ctx-item.danger:hover { background: rgba(138,90,59,0.08); }
-    body.dark .ctx-menu { background: #1e2538; border-color: #2e3a55; }
-    body.dark .ctx-item { color: #f0ede8; }
-    body.dark .ctx-item:hover { background: rgba(240,237,232,0.06); }
-    body.dark .ctx-item.danger { color: #c47a5a; }
-    body.dark .ctx-item.danger:hover { background: rgba(196,122,90,0.12); }
+    body.dark .ctx-menu { background: #191621; border-color: rgba(71,133,137,0.28); }
+    body.dark .ctx-item { color: #F7F5F2; }
+    body.dark .ctx-item:hover { background: rgba(247,245,242,0.06); }
+    body.dark .ctx-item.danger { color: #D4795A; }
+    body.dark .ctx-item.danger:hover { background: rgba(212,121,90,0.12); }
 
     .project-add-card {
       border: 1.5px dashed #d5d0c8; background: none; border-radius: 12px; padding: 16px;
@@ -661,12 +661,12 @@
       border-color: #2C2C2C;
     }
     body.dark .proj-modal .ppc-date .ppc-select-trigger {
-      background: #141d2e; border-color: #2e3a55; color: #f0ede8;
+      background: #0D0B12; border-color: rgba(71,133,137,0.28); color: #F7F5F2;
     }
     .np-hint {
       font-size: 11px; color: #6B7A8D; line-height: 1.35; margin: 6px 0 2px;
     }
-    body.dark .np-hint { color: #8a8580; }
+    body.dark .np-hint { color: #A19DB0; }
     .proj-modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px; }
 
     /* ── Rich-text toolbar for the description field ── */
@@ -1320,7 +1320,7 @@ let HIDDEN_EVENT_IDS = [];
 const STORAGE_KEY = 'kanban-board-data';
 const SYNC_URL = '/api/kanban';
 const PATCH_URL = SYNC_URL + '/patch';
-const APP_VERSION = '1.10.20';
+const APP_VERSION = '1.10.21';
 document.getElementById('versionTag').textContent = 'v' + APP_VERSION;
 
 let editMode = true;

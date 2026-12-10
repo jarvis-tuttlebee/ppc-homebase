@@ -146,9 +146,9 @@
       font-weight: 600;
       border-bottom-color: #2C2C2C;
     }
-    body.dark .view-mode-btn { color: #8a8580; }
+    body.dark .view-mode-btn { color: #A19DB0; }
     body.dark .view-mode-btn:hover,
-    body.dark .view-mode-btn.active { color: #f0ede8; border-bottom-color: #f0ede8; }
+    body.dark .view-mode-btn.active { color: #F7F5F2; border-bottom-color: #F7F5F2; }
 
     .board {
       display: block;
@@ -529,12 +529,12 @@
       background: #6B7A8D;
     }
     body.dark .mood-resize-gutter {
-      background: #1a1f2e;
-      border-color: #2e3a55;
+      background: #0D0B12;
+      border-color: rgba(71,133,137,0.28);
     }
-    body.dark .mood-resize-gutter::before { background: #2e3a55; }
+    body.dark .mood-resize-gutter::before { background: rgba(71,133,137,0.28); }
     body.dark .mood-resize-gutter:hover::before,
-    body.dark .mood-resize-gutter.is-dragging::before { background: #8a8580; }
+    body.dark .mood-resize-gutter.is-dragging::before { background: #A19DB0; }
     body.is-mood-resizing { cursor: row-resize; user-select: none; }
     .mood-canvas {
       position: absolute;
@@ -3900,9 +3900,9 @@
     }
     body.dark .cal-anchor-field input[type="text"],
     body.dark .cal-anchor-field textarea {
-      background: #2a2a2a;
-      border-color: #3a3a3a;
-      color: #f0ede8;
+      background: #0D0B12;
+      border-color: rgba(71,133,137,0.28);
+      color: #F7F5F2;
     }
     .cal-anchor-add-type {
       display: flex;
@@ -5274,7 +5274,7 @@
 const STORAGE_KEY = 'ppc-marketing-data';
 const SYNC_URL = '/api/marketing';
 const MEDIA_UPLOAD_URL = '/api/marketing/media';
-const APP_VERSION = '0.12.118';
+const APP_VERSION = '0.12.119';
 document.getElementById('versionTag').textContent = 'v' + APP_VERSION;
 let marketingHydrated = false;
 let marketingRev = 0;
